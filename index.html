@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electro-Tech Store</title>
+  <link rel="stylesheet" href="css/stley.css">
+  <link rel="stylesheet" href="css/all.css">
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <h1>ELECTRO-TECH</h1>
+        </div>
+        
+        <nav class="nav-actions">
+            <div id="user-info" style="display: flex; gap: 15px; align-items: center;">
+                <a href="login.html" class="btn-login" id="login-link">Login</a>
+                <a href="register.html" class="btn-register" id="register-link">Register</a>
+            </div>
+
+            <div class="cart-icon-wrapper" style="position: relative; margin-left: 20px; cursor: pointer;">
+                <a href="#cart-section" style="text-decoration: none; color: white;">
+                    <i class="fas fa-shopping-cart" style="font-size: 24px;"></i>
+                    <span id="cart_badge" style="
+                        position: absolute;
+                        top: -12px;
+                        right: -12px;
+                        background-color: #00d4ff;
+                        color: black;
+                        border-radius: 50%;
+                        padding: 2px 6px;
+                        font-size: 12px;
+                        font-weight: bold;
+                        display: none;">0</span>
+                </a>
+            </div>
+           <div class="cart-products">
+    <div id="cart-items-preview" style="color: white; font-size: 14px; max-height: 200px; overflow-y: auto;"></div>
+    <a href="cartproducts.html" style="color: #00d4ff; text-decoration: none; font-size: 12px; display: block; margin-top: 5px;">View all products</a>
+</div>
+        </nav>
+    </div>
+</header>
+
+  <section>
+    <div class="products-container">
+        <div class="products">
+            </div>
+    </div>
+</section>
+    
+
+   
+
+    
+
+   
+
+ <div class="cart-container">
+  <h2>🛒 Products Added</h2>
+  <ul id="productList"></ul>
+  <h3> <span id="totalPrice"></span></h3>
+  <button id="showPriceBtn" class="button button1" onclick="showPrice()">Show Price</button>
+  <button id="clearCartBtn" class="button button1" onclick="clearCart()" style="background-color: #4dd0ff; margin-top: 10px;">Clear Cart</button>
+</div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
