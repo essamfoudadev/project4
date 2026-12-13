@@ -28,10 +28,6 @@ Open http://localhost:8000. Use a server rather than opening the files directly:
 - The login is not authentication. It compares what you type with what `localStorage` already holds, so it demonstrates the flow only.
 - Eight products with no search, no filter and no pagination.
 
-## Known issue
-
-The Register link on `login.html` points at `Register.html` with a capital R, while the file is `register.html`. That works on Windows, where file names are case-insensitive, and returns a 404 on GitHub Pages, where they are not. Change the `href` to `register.html` before publishing this on Pages.
-
 ## Next
 
 Move the product list out of `script.js` into a JSON file or a small API, and keep the cart behind the same API so it survives a different browser. After that, replace the `localStorage` login with a real session.
